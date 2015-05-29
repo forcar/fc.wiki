@@ -7,8 +7,8 @@
 #####Restrictions: FADC scaler readout currently implemented only on Sector 1. 
 
 #####GUI IMAGE:
-1. Buttons to select Sector (1-6) , Detector (ECAL,PCAL,FTOF) and Crate (FADC,DSC2)
-2. Menu item _Monitor_ to select display tabs, shown below.
+* 1. Buttons to select Sector (1-6) , Detector (ECAL,PCAL,FTOF) and Crate (FADC,DSC2)
+* 2. Menu item _Monitor_ to select display tabs, shown below.
 
 ![](https://github.com/forcar/fc/blob/master/fcmon/screenshots/FCMON_GUI_2015_05_29__09_15_23.png)
 
