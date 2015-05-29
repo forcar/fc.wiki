@@ -18,16 +18,16 @@
 * Shows scalers in slot/channel format
 * Slot numbers read directly from hardware
 
-![](https://github.com/forcar/fc/blob/master/fcmon/screenshots/FCMON_TAB1_2015_05_29__09_34_22.png)
-
+![](https://github.com/forcar/fc/blob/master/fcmon/screenshots/FCMON_TAB1.png)
+ 
 #####RATES TAB:
 * Shows scalers in detector/view/PMT format 
 * Buttons for accumulating counts and Y-axis LIN/LOG
 
-![](https://github.com/forcar/fc/blob/master/fcmon/screenshots/FCMON_TAB2_2015_05_29__09_34_49.png)
+![](https://github.com/forcar/fc/blob/master/fcmon/screenshots/FCMON_TAB2.png)
 
 #####STRIPCHARTS TAB:
 * Shows scaler stripcharts in detector/view/PMT format
 * Buttons for Z-axis LIN/LOG and slidebar for adjusting ZMIN/ZMAX.
 
-![](https://github.com/forcar/fc/blob/master/fcmon/screenshots/FCMON_TAB3_2015_05_29__09_35_30.png)
+![](https://github.com/forcar/fc/blob/master/fcmon/screenshots/FCMON_TAB3.png)
