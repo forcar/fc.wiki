@@ -21,7 +21,7 @@
 ![](https://github.com/forcar/fc/blob/master/fcmon/screenshots/FCMON_TAB1.png)
  
 #####RATES TAB:
-* Shows scalers rates in Hz using detector/view/PMT format 
+* Shows scaler rates in Hz using detector/view/PMT format 
 * Buttons for accumulating counts and Y-axis LIN/LOG
 
 ![](https://github.com/forcar/fc/blob/master/fcmon/screenshots/FCMON_TAB2.png)
