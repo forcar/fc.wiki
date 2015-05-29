@@ -1,5 +1,7 @@
 #### **FCMON** (**_F_**orward **_C_**arriage **_Mon_**itor)
 
+***
+
 #####Purpose: Display scalers for DSC2 and FADC250 modules on forward carriage.
 
 #####Usage: `fcmon` on any CLON machine. 
