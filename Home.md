@@ -22,7 +22,7 @@
 
 ![](https://github.com/forcar/fc/blob/master/fcmon/screenshots/FCMON_TAB2_2015_05_29__09_34_49.png)
 
-STRIPCHARTS TAB:
+#####STRIPCHARTS TAB:
 1. Shows scaler stripcharts in detector/view/PMT format
 2. Buttons for Z-axis LIN/LOG and slidebar for adjusting ZMIN/ZMAX.
 
