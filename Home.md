@@ -10,11 +10,11 @@
 
 #####GUI IMAGE:
 * Buttons to select Sector (1-6) , Detector (ECAL,PCAL,FTOF) and Crate (FADC,DSC2)
-* Menu item _Monitor_ to select display tabs, shown below.
+* Menu item _Monitor/Scalers_ to select display tabs, shown below.
 
 ![](https://github.com/forcar/fc/blob/master/fcmon/screenshots/FCMON_GUI_2015_05_29__09_15_23.png)
 
-#####SCALERS TAB:
+#####SLOTS TAB:
 * Shows scalers in slot/channel format
 * Slot numbers read directly from hardware
 
