@@ -11,6 +11,8 @@
 ![](https://github.com/forcar/fc/blob/master/fcmon/screenshots/FCMON_GUI_2015_05_29__09_15_23.png)
 
 #####SCALERS TAB:
+1. Show scalers in slot/channel format
+2. Slot numbers read directly from hardware
 
 ![](https://github.com/forcar/fc/blob/master/fcmon/screenshots/FCMON_TAB1_2015_05_29__09_34_22.png)
 
