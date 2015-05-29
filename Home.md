@@ -6,10 +6,18 @@
 
 #####Restrictions: FADC scaler readout currently implemented only on Sector 1. 
 
+#####GUI IMAGE:
+
 ![](https://github.com/forcar/fc/blob/master/fcmon/screenshots/FCMON_GUI_2015_05_29__09_15_23.png)
+
+#####SCALERS TAB:
 
 ![](https://github.com/forcar/fc/blob/master/fcmon/screenshots/FCMON_TAB1_2015_05_29__09_34_22.png)
 
+#####RATES TAB:
+
 ![](https://github.com/forcar/fc/blob/master/fcmon/screenshots/FCMON_TAB2_2015_05_29__09_34_49.png)
+
+STRIPCHARTS TAB:
 
 ![](https://github.com/forcar/fc/blob/master/fcmon/screenshots/FCMON_TAB3_2015_05_29__09_35_30.png)
