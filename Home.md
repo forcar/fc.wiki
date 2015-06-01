@@ -4,7 +4,7 @@
 
 #####Purpose: Display scalers for DSC2 and FADC250 modules on forward carriage.
 
-#####Usage: `fcmon` on any CLON machine. 
+#####Usage: `fcmon` from CLONPC0 machine. 
 
 #####Restrictions: FADC scaler readout currently implemented only on Sector 1. 
 
