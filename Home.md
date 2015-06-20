@@ -10,6 +10,8 @@
 * DiagGuiServer must be running on DSC2 and FADC250 ROCs.
 * For FADC250 scaler readout TET>0 mode must be enabled and pedestals loaded.
 
+***
+
 #####GUI IMAGE:
 * Buttons to select Sector (1-6) , Detector (ECAL,PCAL,FTOF) and Crate (FADC,DSC2,BOTH)
 * Menu item _Monitor/Scalers_ to display scaler tabs, shown below.
