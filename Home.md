@@ -6,7 +6,9 @@
 
 #####Usage: `fcmon` from CLONPC0 machine. 
 
-#####Restrictions: FADC scaler readout currently implemented only on Sector 1. 
+#####Restrictions: 
+* DiagGuiServer must be running on DSC2 and FADC250 ROCs.
+* For FADC250 scaler readout TET>0 mode must be enabled and pedestals loaded.
 
 #####GUI IMAGE:
 * Buttons to select Sector (1-6) , Detector (ECAL,PCAL,FTOF) and Crate (FADC,DSC2,BOTH)
