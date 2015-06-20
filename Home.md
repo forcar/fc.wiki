@@ -24,6 +24,7 @@
 
 #####SLOTS TAB (CRATE: BOTH):
 * Shows both DSC2 discriminator and FADC250 scalers
+* Used to help diagnose cable breaks and threshold settings
 
 ![](https://github.com/forcar/fc/blob/master/fcmon/screenshots/FCMON_SLOTS.png)
 
