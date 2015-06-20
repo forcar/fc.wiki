@@ -16,13 +16,13 @@
 
 ![](https://github.com/forcar/fc/blob/master/fcmon/screenshots/FCMON_GUI.png)
 
-#####SLOTS TAB (DSC2 or FADC):
+#####SLOTS TAB (CRATE: DSC2 or FADC):
 * Shows scalers using slot/channel format
 * Slot numbers read directly from hardware
 
 ![](https://github.com/forcar/fc/blob/master/fcmon/screenshots/FCMON_TAB1.png)
 
-#####SLOTS TAB (BOTH):
+#####SLOTS TAB (CRATE: BOTH):
 * Shows both DSC2 discriminator and FADC250 scalers
 
 ![](https://github.com/forcar/fc/blob/master/fcmon/screenshots/FCMON_SLOTS.png)
