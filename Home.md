@@ -12,7 +12,7 @@
 
 ***
 
-#####GUI IMAGE:
+#####GUI MAINFRAME:
 * Buttons to select Sector (1-6) , Detector (ECAL,PCAL,FTOF) and Crate (FADC,DSC2,BOTH)
 * Menu item _Monitor/Scalers_ to display scaler tabs, shown below.
 
