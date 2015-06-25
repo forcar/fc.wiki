@@ -10,6 +10,7 @@
     <input>=Enter et or evio filename 
     <runno>=Current run number shown in RunControl
     <sector>=Sector on which DAQ is running.
+    Optional arguments:
     <det>=0,1,2 for ecal,pcal,ftof 
     <slot>=FADC slot <3-10,13-16 (FTOF,PCAL) 13-18 (ECAL)>
     <thrsh>=For at least one channel per slot pulse sum must exceed <thrsh> 
