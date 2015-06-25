@@ -4,7 +4,7 @@
 
 #####Purpose: Read Forward Carriage raw data from ET Ring and create monitoring histograms. 
 
-#####Usage: et2rzh <input> <runno> <sector> <maxevents> <det> <slot> <thrsh> <nskp> <ymax> 
+    Usage: et2rzh <input> <runno> <sector> <maxevents> <det> <slot> <thrsh> <nskp> <ymax> 
     Purpose: Creates histo file 'forcar_s<sector>_<runno>.rzh' for use with fcMon.kumac 
     Purpose: Also use as realtime monitor of FADC data in raw mode 
     <input>=Enter et or evio filename 
