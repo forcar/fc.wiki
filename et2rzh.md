@@ -2,12 +2,9 @@
 
 ***
 
-#####Purpose: Read Forward Carriage raw data from ET Ring and create monitoring histograms. 
-
-    Usage: et2rzh <input> <runno> <sector> <maxev> <det> <slot> <thrsh> <nskp> <ymax> 
-    Purpose: Creates histo file 'forcar_s<sector>_<runno>.rzh' for use with fcMon.kumac 
-    Purpose: Also use as realtime monitor of FADC data in raw mode 
-    <input>=Enter et or evio filename
+#####Purpose: Reads Forward Carriage raw data and creates monitoring histograms. 
+#####Usage: et2rzh \<input\> \<runno\> \<sector\> \<maxev\> \<det\> \<slot\> \<thrsh\> \<nskp\> \<ymax\> 
+    <input>="et" or evio filename
     <runno>=Current run number shown in RunControl
     <sector>=Sector on which DAQ is running
     <maxev>=Maximum events to accumulate
@@ -17,6 +14,9 @@
     <thrsh>=For at least one channel per slot pulse sum must exceed <thrsh> 
     <nskp>=Skip <nskp> events before plotting 
     <ymax>=Max y scale of FADC vs. samples  
+#####Output:
+* Creates histo file 'forcar_s\<sector\>_\<runno\>.rzh' for use with fcMon.kumac.
+* Displays realtime plots of FADC data in raw mode (optional arguments). 
 
 #####Restrictions: 
 * Single sector readout only.   
