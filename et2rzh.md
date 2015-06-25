@@ -8,6 +8,8 @@
     Purpose: Creates histo file 'forcar_s<sector>_<runno>.rzh' for use with fcMon.kumac 
     Purpose: Also use as realtime monitor of FADC data in raw mode 
     <input>=Enter et or evio filename 
+    <runno>=Current run number shown in RunControl
+    <sector>=Sector on which DAQ is running.
     <det>=0,1,2 for ecal,pcal,ftof 
     <slot>=FADC slot <3-10,13-16 (FTOF,PCAL) 13-18 (ECAL)>
     <thrsh>=For at least one channel per slot pulse sum must exceed <thrsh> 
