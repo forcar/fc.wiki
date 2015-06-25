@@ -21,4 +21,4 @@
 
 #####Restrictions: 
 * Single sector readout only.   
-* DAQ must be running and et2rzh run from one of the six ROCs for that sector.
+* DAQ must be running in ET mode. 
