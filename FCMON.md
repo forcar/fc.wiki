@@ -13,7 +13,10 @@
 ***
 
 #####GUI MAINFRAME:
-* Buttons to select Sector (1-6) , Detector (ECAL,PCAL,FTOF) and Crate (FADC,DSC2,BOTH)
+* Click the Radio Buttons to select the following:
+  1. Sector (1-6) 
+  2. Detector (ECAL,PCAL,FTOF) 
+  3. Crate (FADC,DSC2,BOTH)
 * Menu item _Monitor/Scalers_ to display scaler tabs, shown below.
 
 ![](https://github.com/forcar/fc/blob/master/fcmon/screenshots/FCMON_GUI.png)
