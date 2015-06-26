@@ -19,4 +19,12 @@
 * pawlogon.kumac, utilGenColormap.kumac, higz_windows.dat, forcar-s[sec]-[run].rzh
 
 ####Example Plots:
-![](http://github.com/forcar/fc/kumacs/screenshots/fcMon-ftof-ped.png)
+![](https://github.com/forcar/fc/blob/master/kumacs/screenshots/fcMon-ftof-ped.png)
+![](https://github.com/forcar/fc/blob/master/kumacs/screenshots/fcMon-pcal-raw.png)
+![](https://github.com/forcar/fc/blob/master/kumacs/screenshots/fcMon-ecal-raw.png)
+![](https://github.com/forcar/fc/blob/master/kumacs/screenshots/fcMon-ftof-raw.png)
+![](https://github.com/forcar/fc/blob/master/kumacs/screenshots/fcMon-pcal-adc-hw.png)
+![](https://github.com/forcar/fc/blob/master/kumacs/screenshots/fcMon-pcal-adc-fc.png)
+![](https://github.com/forcar/fc/blob/master/kumacs/screenshots/fcMon-ecal-adc-fc.png)
+![](https://github.com/forcar/fc/blob/master/kumacs/screenshots/fcMon-ecal-tdc-fc.png)
+
