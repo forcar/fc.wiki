@@ -3,8 +3,8 @@
 ***
 
 #####Purpose: Reads Forward Carriage raw data and creates monitoring histograms. 
-#####Usage: et2rzh \<input\> \<runno\> \<sector\> \<maxev\> 
-#####Optional arguments: \<det\> \<slot\> \<thrsh\> \<nskp\> \<ymax\> 
+#####Usage: `et2rzh <input> <runno> <sector> <maxev>` 
+#####Optional arguments: `<det> <slot> <thrsh> <nskp> <ymax>` 
     <input>="et" or evio filename
     <runno>=Current run number shown in RunControl
     <sector>=Sector on which DAQ is running
