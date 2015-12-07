@@ -5,9 +5,9 @@
 
 #####Purpose: Display strip and pixel data from the Electromagnetic Calorimeter.
 
-#####Usage: `run org.jlab.mon.ECMon` from COATJAVA directory (make sure clasmon.jar is in your lib/clas/* path).
+#####Usage: `run org.jlab.mon.ECMon` from COATJAVA directory.
 
 #####Restrictions: 
-* None
+* clasmon.jar must be in you lib/clas/* or lib/plugins/* path.
 
 ***
