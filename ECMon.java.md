@@ -1,5 +1,5 @@
 # ECMon.java
-#### **ECMon** (**_E_**lectromagnetic **_C_**alorimeter **_M_**onitor)
+#### **ECMon** (**_E_**lectromagnetic **_C_**alorimeter **_Mon_**itor)
 
 ***
 
