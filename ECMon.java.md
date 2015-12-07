@@ -5,7 +5,7 @@
 
 #####Purpose: Display strip and pixel data from the Electromagnetic Calorimeter.
 
-#####Usage: ./ECMon.sh '<threshold (def=20)>' from COATJAVA directory.
+#####Usage: `./ECMon.sh <threshold (def=20)>` from COATJAVA directory.
 
 #####Restrictions: 
 * clasmon.jar must be in you lib/clas/* or lib/plugins/* path.
