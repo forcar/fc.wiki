@@ -19,4 +19,4 @@
 ##### PIXEL VIEW
 ![](https://github.com/forcar/fc/blob/master/clasmon/src/org/jlab/mon/Screenshots/ECMon-2.png)
 ##### ANIMATED VIEW
-https://github.com/forcar/fc/blob/master/clasmon/src/org/jlab/mon/Screenshots/ECMon-3.gif
+![](https://github.com/forcar/fc/blob/master/clasmon/src/org/jlab/mon/Screenshots/ECMon-3.gif)
