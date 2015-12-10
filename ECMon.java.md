@@ -8,7 +8,7 @@
 #####Usage: `./ECMon.sh <threshold (def=20)>` from COATJAVA directory.
 
 #####Restrictions: 
-* `clasmon.jar` must be in your `lib/clas/*` or `lib/plugins/*` path.
+* `clas-fc.jar` must be in your `lib/clas/*` or `lib/plugins/*` path.
 * Latest `coat-libs-2.0-SNAPSHOT.jar` in `lib/clas`.
 
 ***
