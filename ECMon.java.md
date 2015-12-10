@@ -15,8 +15,8 @@
 
 ####GUI Mainframe
 ##### STRIP VIEW
-![](https://github.com/forcar/fc/blob/master/clasmon/src/org/jlab/mon/Screenshots/ECMon-1.png)
+![](https://github.com/forcar/fc/blob/master/images/ECMon-1.png)
 ##### PIXEL VIEW
-![](https://github.com/forcar/fc/blob/master/clasmon/src/org/jlab/mon/Screenshots/ECMon-2.png)
+![](https://github.com/forcar/fc/blob/master/images/ECMon-2.png)
 ##### ANIMATED VIEW
-![](https://github.com/forcar/fc/blob/master/clasmon/src/org/jlab/mon/Screenshots/ECMon-3.gif)
+![](https://github.com/forcar/fc/blob/master/images/ECMon-3.gif)
