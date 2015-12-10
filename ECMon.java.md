@@ -8,7 +8,7 @@
 #####Usage: ./[ECMon.sh](https://github.com/forcar/fc/tree/master/clas-fc) `<threshold (def=20)>` from COATJAVA directory.
 
 #####Restrictions: 
-* [class-fc.jar](https://github.com/forcar/fc/tree/master/clas-fc) must be in your `lib/clas/*` or `lib/plugins/*` path.
+* [clas-fc.jar](https://github.com/forcar/fc/tree/master/clas-fc) must be in your `lib/clas/*` or `lib/plugins/*` path.
 * Latest `coat-libs-2.0-SNAPSHOT.jar` in `lib/clas`.
 
 ***
