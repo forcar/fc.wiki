@@ -5,7 +5,7 @@
 
 #####Purpose: Display strip and pixel data from the Electromagnetic Calorimeter.
 
-#####Usage: `./[ECMon.sh](https://github.com/forcar/fc/tree/master/clas-fc) <threshold (def=20)>` from COATJAVA directory.
+#####Usage: ./[ECMon.sh](https://github.com/forcar/fc/tree/master/clas-fc) `<threshold (def=20)>` from COATJAVA directory.
 
 #####Restrictions: 
 * [class-fc.jar](https://github.com/forcar/fc/tree/master/clas-fc) must be in your `lib/clas/*` or `lib/plugins/*` path.
