@@ -9,7 +9,7 @@
 
 #####Required JAR files in lib/clas/* or lib/plugins/* path: 
 * [clas-fc.jar] (https://github.com/forcar/fc/tree/master/clas-fc)
-* [coat-libs-2.0-SNAPSHOT.jar (https://github.com/forcar/fc/tree/master/clas-fc)
+* [coat-libs-2.0-SNAPSHOT.jar] (https://github.com/forcar/fc/tree/master/clas-fc)
 * [clasrec-ec-2.0-SNAPSHOT.jar](https://github.com/forcar/fc/tree/master/clas-fc)
 
 ***
