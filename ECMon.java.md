@@ -15,7 +15,6 @@
 #####Sample input EVIO files:
 * `/work/clas/clas12/lcsmith/clas12/forcar/gemc/fc-muon-500k-s2.evio`  
 * `/work/clas/clas12/lcsmith/clas12/forcar/data/sector2_000251_mode7.evio.0`  
-***
 
 ####GUI Mainframe
 ##### STRIP VIEW
