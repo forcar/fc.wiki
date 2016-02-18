@@ -5,11 +5,12 @@
 
 #####Purpose: Display strip and pixel data from the Electromagnetic Calorimeter.
 
-#####Usage: ./[ECMon.sh](https://github.com/forcar/fc/tree/master/clas-fc) `<threshold (def=20)>` from COATJAVA directory.
+#####Usage: ./[ECMon.sh](https://github.com/forcar/fc/tree/master/clas-fc) from COATJAVA directory.
 
-#####Restrictions: 
-* [clas-fc.jar coat-libs-2.0-SNAPSHOT.jar clasrec-ec-2.0-SNAPSHOT.jar](https://github.com/forcar/fc/tree/master/clas-fc) must be in your `lib/clas/*` or `lib/plugins/*` path.
-* Latest `coat-libs-2.0-SNAPSHOT.jar` in `lib/clas`.
+#####Required JAR files in lib/clas/* or lib/plugins/* path: 
+* [clas-fc.jar] (https://github.com/forcar/fc/tree/master/clas-fc)
+* [coat-libs-2.0-SNAPSHOT.jar (https://github.com/forcar/fc/tree/master/clas-fc)
+* [clasrec-ec-2.0-SNAPSHOT.jar](https://github.com/forcar/fc/tree/master/clas-fc)
 
 ***
 
