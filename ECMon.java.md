@@ -13,8 +13,8 @@
 * [clasrec-ec-2.0-SNAPSHOT.jar](https://github.com/forcar/fc/tree/master/clas-fc)
 
 #####Sample input EVIO files:
-* </work/clas/clas12/lcsmith/clas12/forcar/gemc/fc-muon-500k-s2.evio> (GEMC muons)
-* </work/clas/clas12/lcsmith/clas12/forcar/data/sector2_000251_mode7.evio.0> (Forward Carriage cosmics)
+* <`/work/clas/clas12/lcsmith/clas12/forcar/gemc/fc-muon-500k-s2.evio`> (GEMC muons)
+* <`/work/clas/clas12/lcsmith/clas12/forcar/data/sector2_000251_mode7.evio.0`> (Forward Carriage cosmics)
 ***
 
 ####GUI Mainframe
