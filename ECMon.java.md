@@ -9,7 +9,7 @@
 
 #####Description of Classes:
 
-ECMon extends abstract class [DetectorMonitor](https://github.com/forcar/fc/blob/master/clas-fc/src/org/jlab/ecmon/utils/DetectorMonitor.java) which provides the abstract methods init(),analyze() and close() and implements the COATJAVA interfaces [IDetectorProcessor] (https://github.com/gavalian/clas12/blob/9407437afb85433efdede40945c7f68d359a29d0/clasrec-main/src/main/java/org/jlab/clas12/basic/IDetectorProcessor.java) and [IDetectorListener](https://github.com/gavalian/clas12/blob/139894c464724c3744f4ddd1f51ddca24b54d55a/clasrec-main/src/main/java/org/jlab/clas12/calib/IDetectorListener.java).
+ECMon extends abstract class [DetectorMonitor](https://github.com/forcar/fc/blob/master/clas-fc/src/org/jlab/ecmon/utils/DetectorMonitor.java) which provides the abstract methods init(),analyze() and close() and implements the COATJAVA interfaces [IDetectorProcessor] (https://github.com/gavalian/clas12/blob/9407437afb85433efdede40945c7f68d359a29d0/clasrec-main/src/main/java/org/jlab/clas12/basic/IDetectorProcessor.java) (which provides the EVIO event to ECMon) and [IDetectorListener](https://github.com/gavalian/clas12/blob/139894c464724c3744f4ddd1f51ddca24b54d55a/clasrec-main/src/main/java/org/jlab/clas12/calib/IDetectorListener.java) (which passes to ECMon a descriptor of the detector shape entered by the mouse and updates the colors of the detector shapes.)
 #####Required JAR files in lib/clas/* or lib/plugins/* path: 
 * [clas-fc.jar] (https://github.com/forcar/fc/tree/master/clas-fc)
 * [coat-libs-2.0-SNAPSHOT.jar] (https://github.com/forcar/fc/tree/master/clas-fc)
