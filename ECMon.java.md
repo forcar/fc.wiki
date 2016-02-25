@@ -3,7 +3,7 @@
 
 ***
 
-#####Purpose: Display strip and pixel data from the Electromagnetic Calorimeter.
+#####Purpose: Display raw and calibrated strip and pixel data from the Electromagnetic Calorimeter.
 
 #####Usage: [ECMon.sh](https://github.com/forcar/fc/tree/master/clas-fc)
 
