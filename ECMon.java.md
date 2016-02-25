@@ -5,7 +5,7 @@
 
 #####Purpose: Display strip and pixel data from the Electromagnetic Calorimeter.
 
-#####Usage: [ECMon.sh](https://github.com/forcar/fc/tree/master/clas-fc) from [COATJAVA directory](https://userweb.jlab.org/~gavalian/software/coatjava/coatjava-2.0.tar.gz).
+#####Usage: [ECMon.sh](https://github.com/forcar/fc/tree/master/clas-fc).
 
 #####Description of Classes:
 
@@ -17,7 +17,7 @@ The graphical context of ECMon is provided by the [MonitorApp](https://github.co
 * /etc/bankdefs/clas12/ (standard component of COATJAVA distribution)
 * /etc/bankdefs/clas12/translation (for decoding data from Forward Carriage)
 
-#####Place these JAR files from the clas-fc Git repository into the lib/clas/* or lib/plugins/* path: 
+#####These JAR files should supersede any pre-existing copies in the lib/clas/* or lib/plugins/* path: 
 * [clas-fc.jar] (https://github.com/forcar/fc/tree/master/clas-fc)
 * [coat-libs-2.0-SNAPSHOT.jar] (https://github.com/forcar/fc/tree/master/clas-fc)
 * [clasrec-ec-2.0-SNAPSHOT.jar](https://github.com/forcar/fc/tree/master/clas-fc)
