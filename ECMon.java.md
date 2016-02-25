@@ -15,7 +15,7 @@ The graphical context of ECMon is provided by the [MonitorApp](https://github.co
 
 #####Required txt files:
 * `/etc/bankdefs/clas12/*.xml` (standard component of COATJAVA distribution)
-* `/etc/bankdefs/clas12/translation/*.table` (for decoding data from Forward Carriage)
+* `/etc/bankdefs/translation/*.table` (for decoding data from Forward Carriage)
 
 #####These JAR files should supersede any pre-existing copies in the lib/clas/* or lib/plugins/* path of COATJAVA directory: 
 * [clas-fc.jar] (https://github.com/forcar/fc/tree/master/clas-fc)
