@@ -7,7 +7,7 @@
 
 #####Usage: [ECMon.sh](https://github.com/forcar/fc/tree/master/clas-fc) from COATJAVA directory.
 
-#####COATJAVA directory: wget https://userweb.jlab.org/~gavalian/software/coatjava/coatjava-2.0.tar.gz
+##### [COATJAVA](https://userweb.jlab.org/~gavalian/software/coatjava/coatjava-2.0.tar.gz)
 
 #####Description of Classes:
 
