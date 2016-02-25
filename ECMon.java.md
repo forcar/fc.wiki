@@ -14,8 +14,8 @@ ECMon extends abstract class [DetectorMonitor](https://github.com/forcar/fc/blob
 The graphical context of ECMon is provided by the [MonitorApp](https://github.com/forcar/fc/blob/master/clas-fc/src/org/jlab/ecmon/utils/MonitorApp.java) class.  MonitorApp displays a detector panel at left and a monitor panel at right.  The detector elements are built from [DetectorShape2D](https://github.com/gavalian/clas12/blob/ba49b2167c4632c5b0b33d86bd93823bcd69cc53/clasrec-main/src/main/java/org/jlab/clas12/calib/DetectorShape2D.java) objects and displayed inside [DetectorShapeView2D](https://github.com/forcar/fc/blob/master/clas-fc/src/org/jlab/ecmon/utils/DetectorShapeView2D.java) panels which are organized as tabs in ECMon using [DetectorShapeTabView](https://github.com/forcar/fc/blob/master/clas-fc/src/org/jlab/ecmon/utils/DetectorShapeTabView.java).  The monitor panel derives from the [CanvasViewPanel](https://github.com/forcar/fc/blob/master/clas-fc/src/org/jlab/ecmon/utils/CanvasViewPanel.java) class which is a tabbed pane with each tab containing an [EmbeddedCanvas](https://github.com/gavalian/clas12/blob/a2fd460beb12034aeddd1ad5e0373715cf7c7f70/jroot/src/main/java/org/root/basic/EmbeddedCanvas.java) which displays a group of user-defined monitored objects (Histos,graphs,tables).  Typically these monitored objects are updated according to the detector element identified by the mouse in the detector view.  Basically the framework provides the callback from the detector object mouseover to the EmbeddedCanvas and it is up to the user to decide how to map that connection to the desired monitored or calibrated object.
 
 #####Required txt files:
-* /etc/bankdefs/clas12/ (standard component of COATJAVA distribution)
-* /etc/bankdefs/clas12/translation (for decoding data from Forward Carriage)
+* /etc/bankdefs/clas12/*.xml (standard component of COATJAVA distribution)
+* /etc/bankdefs/clas12/translation/*.table (for decoding data from Forward Carriage)
 
 #####These JAR files should supersede any pre-existing copies in the lib/clas/* or lib/plugins/* path of COATJAVA directory: 
 * [clas-fc.jar] (https://github.com/forcar/fc/tree/master/clas-fc)
