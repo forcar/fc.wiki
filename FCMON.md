@@ -4,7 +4,7 @@
 
 #####Purpose: Display scalers for DSC2 and FADC250 modules on forward carriage.
 
-#####Usage: `fcmon` from CLONSL1, 'fcmon64' from CLONSL2. 
+#####Usage: `fcmon` from CLONSL1, `fcmon64` from CLONSL2. 
 
 #####Restrictions: 
 * DiagGuiServer must be running on DSC2 and FADC250 ROCs.
