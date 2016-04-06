@@ -8,8 +8,9 @@
 
 #####Restrictions: 
 * DiagGuiServer must be running on DSC2 and FADC250 ROCs.
-* For FADC250 scaler readout TET>0 mode must be enabled and pedestals loaded.
-* For DSC2 scaler readout thresholds are set from `$CLON_PARMS/dsc2/tdc<det><sector>.cnf`.  These files are loaded using command `dimanv <roc> set <configfile>`
+* For FADC250 scaler readout TET>0 mode must be enabled and pedestals loaded using `fadc250` command.
+* For DSC2 scaler readout thresholds are set from `$CLON_PARMS/dsc2/tdc<det><sector>.cnf`.  These files are loaded using command `dimanv <roc> set <configfile>`.
+* For more details see `fadc250` and `dimanv` commands for usage information.
 
 ***
 
