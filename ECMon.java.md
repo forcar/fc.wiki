@@ -5,7 +5,7 @@
 
 #####Purpose: Display and monitor raw and calibrated data from the Electromagnetic Calorimeter.
 
-#####Usage: [FCMon.sh](https://github.com/forcar/fc/tree/master/clas-fc)
+#####Usage: [ECMon.sh](https://github.com/forcar/fc/tree/master/clas-fc)
 
 #####Status: Only original Electromagnetic Calorimeter currently implemented. 
 
