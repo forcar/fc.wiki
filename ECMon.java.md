@@ -1,17 +1,17 @@
-# FCMon.java
-#### **[FCMon](https://github.com/forcar/fc/blob/master/clas-fc/src/org/jlab/ecmon/ui/ECMon.java)** (**_F_**orward **_C_**arriage **_Mon_**itor)
+# ECMon.java
+#### **[ECMon](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECMon.java)** (**_E_**lectromagnetic **_C_**alorimeter **_Mon_**itor)
 
 ***
 
-#####Purpose: Display and monitor raw and calibrated data from the Forward Carriage detectors.
+#####Purpose: Display and monitor raw and calibrated data from the Electromagnetic Calorimeter.
 
 #####Usage: [FCMon.sh](https://github.com/forcar/fc/tree/master/clas-fc)
 
-#####Status: Only Electromagnetic Calorimeter currently implemented. 
+#####Status: Only original Electromagnetic Calorimeter currently implemented. 
 
 #####Description of Classes:
 
-FCMon extends abstract class [DetectorMonitor](https://github.com/forcar/fc/blob/master/clas-fc/src/org/jlab/ecmon/utils/DetectorMonitor.java) which provides the abstract methods init(),analyze() and close() and implements the COATJAVA interfaces [IDetectorProcessor] (https://github.com/gavalian/clas12/blob/9407437afb85433efdede40945c7f68d359a29d0/clasrec-main/src/main/java/org/jlab/clas12/basic/IDetectorProcessor.java) (which provides the EVIO event to FCMon) and [IDetectorListener](https://github.com/gavalian/clas12/blob/139894c464724c3744f4ddd1f51ddca24b54d55a/clasrec-main/src/main/java/org/jlab/clas12/calib/IDetectorListener.java) (which passes to FCMon a descriptor of the detector shape entered by the mouse for updating displayed histograms or graphs, as well as the shape itself for updating colors.)
+ECMon extends abstract class [DetectorMonitor](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/ecmon/utils/DetectorMonitor.java) which provides the abstract methods init(),analyze() and close() and implements the COATJAVA interfaces [IDetectorProcessor] (https://github.com/gavalian/clas12/blob/9407437afb85433efdede40945c7f68d359a29d0/clasrec-main/src/main/java/org/jlab/clas12/basic/IDetectorProcessor.java) (which provides the EVIO event to FCMon) and [IDetectorListener](https://github.com/gavalian/clas12/blob/139894c464724c3744f4ddd1f51ddca24b54d55a/clasrec-main/src/main/java/org/jlab/clas12/calib/IDetectorListener.java) (which passes to FCMon a descriptor of the detector shape entered by the mouse for updating displayed histograms or graphs, as well as the shape itself for updating colors.)
 
 The graphical context of FCMon is provided by the [MonitorApp](https://github.com/forcar/fc/blob/master/clas-fc/src/org/jlab/ecmon/utils/MonitorApp.java) class, which also handles EVIO I/O from either a disk file or the ET ring.  MonitorApp displays a detector panel at left and a monitor panel at right.  The detector elements are built from [DetectorShape2D](https://github.com/gavalian/clas12/blob/ba49b2167c4632c5b0b33d86bd93823bcd69cc53/clasrec-main/src/main/java/org/jlab/clas12/calib/DetectorShape2D.java) objects and displayed inside [DetectorShapeView2D](https://github.com/forcar/fc/blob/master/clas-fc/src/org/jlab/ecmon/utils/DetectorShapeView2D.java) panels which are organized as tabs in FCMon using [DetectorShapeTabView](https://github.com/forcar/fc/blob/master/clas-fc/src/org/jlab/ecmon/utils/DetectorShapeTabView.java).  The monitor panel derives from the [CanvasViewPanel](https://github.com/forcar/fc/blob/master/clas-fc/src/org/jlab/ecmon/utils/CanvasViewPanel.java) class which is a tabbed pane with each tab containing an [EmbeddedCanvas](https://github.com/gavalian/clas12/blob/a2fd460beb12034aeddd1ad5e0373715cf7c7f70/jroot/src/main/java/org/root/basic/EmbeddedCanvas.java) which displays a group of user-defined monitored objects (Histos,graphs,tables).  Typically these monitored objects are updated according to the detector element identified by the mouse in the detector view.  Basically the framework provides the callback from the detector object mouseover to the EmbeddedCanvas and it is up to the user to decide how to map that connection to the desired monitored or calibrated object.
 
