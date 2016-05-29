@@ -3,7 +3,7 @@
 
 ***
 
-#####Purpose: Display and monitor raw and calibrated data from the Electromagnetic Calorimeter.
+#####Purpose: Display and monitor raw and calibrated data from the Electromagnetic Calorimeters.
 
 #####Usage: [ECMon.sh](https://github.com/forcar/fc/tree/master/clas-fc)
 
