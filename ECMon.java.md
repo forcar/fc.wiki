@@ -17,7 +17,7 @@ The graphical context of ECMon is provided by the [MonitorApp](https://github.co
 
 Mouseover callback capability was added by adding detectorListeners to the callbackMouseCoordinates method using a private copy of Gagik's [DetectorShapeView2D](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/DetectorShapeView2D.java) class. 
 
-Calibrated EC or PCAL strips are stored using the [CalibrationData](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/CalibrationData.java) class.  
+Calibrated EC or PCAL strips are stored using the [CalibrationData](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/CalibrationData.java) class.  Button groups to control detector element color maps as well as a Timer and slide bar to control refresh rate in the absence of mouse motion were also added.
 
 #####Required txt files:
 * `/etc/bankdefs/clas12/*.xml` (standard component of COATJAVA distribution)
