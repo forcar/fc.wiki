@@ -7,7 +7,7 @@
 
 #####Usage: [ECMon.sh](https://github.com/forcar/fc/tree/master/clas-fc)
 
-#####Status: Only original Electromagnetic Calorimeter currently implemented. 
+#####Status: Both PCAL and EC Electromagnetic Calorimeters currently implemented. 
 
 #####Description of Classes:
 
