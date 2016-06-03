@@ -20,7 +20,7 @@ Detector shapes for strips and pixels are derived from CCDB using the [CalDrawDB
 
 Mouseover callback capability was introduced by adding detectorListeners to the callbackMouseCoordinates method using a private copy of Gagik's [DetectorShapeView2D](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/DetectorShapeView2D.java) class.  Button groups to control detector element color maps as well as a Timer to control refresh rate in the absence of mouse motion were also added.
 
-Customized control panel classes are:  [EventControl](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/EventControl.java), [DisplayControl](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/EventControl.java) and [Mode7Emulation](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/Mode7Emulation.java).
+Customized control panel classes are:  [EventControl](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/EventControl.java), [DisplayControl](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/DisplayControl.java) and [Mode7Emulation](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/Mode7Emulation.java).
 
 Calibrated EC or PCAL strips are stored using the [CalibrationData](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/CalibrationData.java) class. 
 
