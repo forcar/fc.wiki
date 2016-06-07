@@ -22,6 +22,8 @@ Mouseover callback capability was introduced by adding detectorListeners to the 
 
 Customized control panel classes are:  [EventControl](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/EventControl.java), [DisplayControl](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/DisplayControl.java) and [Mode7Emulation](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/Mode7Emulation.java).
 
+Customized FADC Mode1 fitter is [FADCFitter](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/FADCFitter.java).
+
 Calibrated EC or PCAL strips are stored using the [CalibrationData](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/CalibrationData.java) class. 
 
 #####Required txt files:
