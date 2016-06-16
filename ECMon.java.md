@@ -30,7 +30,7 @@ Calibrated EC or PCAL strips are stored using the [CalibrationData](https://gith
 * [Mode1](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECMode1App.java)
 * [SingleEvent](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECSingleEventApp.java)
 * [Occupancy](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECOccupancyApp.java)
-* [Attenuation](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECAttenuationApp.java)
+* [Attenuation](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECAttenApp.java)
 * [Pedestal](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECPedestalApp.java)
 * [Timing](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECTimingApp.java)
 * [RawHistos](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECRawHistoApp.java)
