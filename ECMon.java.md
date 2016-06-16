@@ -26,6 +26,13 @@ Customized FADC Mode1 fitter is [FADCFitter](https://github.com/forcar/fc/blob/m
 
 Calibrated EC or PCAL strips are stored using the [CalibrationData](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/CalibrationData.java) class. 
 
+#####Canvas Tab Application Classes
+* [ECMode1](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECMode1App.java)
+* [ECSingleEvent](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECSingleEventApp.java)
+*
+*
+*
+*
 #####Required txt files:
 * `/etc/bankdefs/clas12/*.xml` (standard component of COATJAVA distribution)
 * `/etc/bankdefs/translation/*.table` (for decoding data from Forward Carriage)
