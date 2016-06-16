@@ -29,15 +29,18 @@ Calibrated EC or PCAL strips are stored using the [CalibrationData](https://gith
 #####Canvas Tab Application Classes
 * [ECMode1](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECMode1App.java)
 * [ECSingleEvent](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECSingleEventApp.java)
-*
-*
-*
-*
+* [ECOccupancy](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECOccupancy.java)
+* [ECAttenuation](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECAttenuationApp.java)
+* [ECPedestal](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECPedestalApp.java)
+* [Timing](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECTimingApp.java)
+* [RawHistos](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECRawHistoApp.java)
+
 #####Required txt files:
 * `/etc/bankdefs/clas12/*.xml` (standard component of COATJAVA distribution)
 * `/etc/bankdefs/translation/*.table` (for decoding data from Forward Carriage)
 
-#####These JAR files should supersede any pre-existing copies in the lib/clas/* or lib/plugins/* path of COATJAVA directory: 
+#####JAR files
+These JAR files should supersede any pre-existing copies in the lib/clas/* or lib/plugins/* path of COATJAVA directory: 
 * [clas-fc.jar] (https://github.com/forcar/fc/tree/master/clas-fc)
 * [coat-libs-2.0-SNAPSHOT.jar] (https://github.com/forcar/fc/tree/master/clas-fc)
 * [clasrec-ec-2.0-SNAPSHOT.jar](https://github.com/forcar/fc/tree/master/clas-fc)
