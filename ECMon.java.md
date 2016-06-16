@@ -27,11 +27,11 @@ Customized FADC Mode1 fitter is [FADCFitter](https://github.com/forcar/fc/blob/m
 Calibrated EC or PCAL strips are stored using the [CalibrationData](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/CalibrationData.java) class. 
 
 #####Canvas Tab Application Classes
-* [ECMode1](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECMode1App.java)
-* [ECSingleEvent](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECSingleEventApp.java)
-* [ECOccupancy](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECOccupancy.java)
-* [ECAttenuation](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECAttenuationApp.java)
-* [ECPedestal](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECPedestalApp.java)
+* [Mode1](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECMode1App.java)
+* [SingleEvent](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECSingleEventApp.java)
+* [Occupancy](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECOccupancy.java)
+* [Attenuation](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECAttenuationApp.java)
+* [Pedestal](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECPedestalApp.java)
 * [Timing](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECTimingApp.java)
 * [RawHistos](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECRawHistoApp.java)
 
