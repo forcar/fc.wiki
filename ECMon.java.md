@@ -48,8 +48,6 @@ At the bottom of the monitor panel are buttons to **Clear**, **Save** or **Load*
 
 Detector shapes for strips and pixels are derived from CCDB using the [CalDrawDB](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/CalDrawDB.java) class written by Nick Compton.  Vertex coordinates for pixels are found from all possible U,V,W strip overlaps using Polygon2D* methods from the [javaGeom](https://github.com/dlegland/javaGeom) package.  Utility classes [Pixel.java](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/Pixel.java) and [Strip.java](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/Strip.java) are used to store relevant information needed for strip PCAL and EC PMT gain and attenuation calibrations.  Both detector shape initialization and utility class filling is performed by [ECPixels](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ec/ECPixels.java). 
 
-Mouseover callback capability was introduced by adding detectorListeners to the callbackMouseCoordinates method using a private copy of Gagik's [DetectorView2D](https://github.com/forcar/fc/blob/1fa6fa79aabff61cea90f42f832869867add1f18/clas-fc/src/org/clas/fcmon/detector/view/DetectorView2D.java) class. 
-
 Calibrated EC or PCAL strips are stored using the [CalibrationData](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/CalibrationData.java) class. 
 
 #####Canvas Tab Application Classes
