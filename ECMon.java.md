@@ -16,9 +16,9 @@ ECMon extends abstract class [DetectorMonitor](https://github.com/forcar/fc/blob
 
 The graphical context of ECMon is provided by the [MonitorApp](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/MonitorApp.java) class, which also handles EVIO I/O from either a disk file or the ET ring.  MonitorApp displays a detector panel at top left, a set of control panels at bottom left and a monitor panel at right.  
 
-### Detector Panel
 ![](https://github.com/forcar/fc/blob/master/images/ECMon-1.png)
 
+### Detector Panel
 The detector elements are built from [DetectorShape2D](https://github.com/forcar/fc/blob/1fa6fa79aabff61cea90f42f832869867add1f18/clas-fc/src/org/clas/fcmon/detector/view/DetectorShape2D.java) objects and displayed inside  [DetectorPane2D](https://github.com/forcar/fc/blob/1fa6fa79aabff61cea90f42f832869867add1f18/clas-fc/src/org/clas/fcmon/detector/view/DetectorPane2D.java) panels which are organized as layers in ECMon using  [DetectorView2D](https://github.com/forcar/fc/blob/1fa6fa79aabff61cea90f42f832869867add1f18/clas-fc/src/org/clas/fcmon/detector/view/DetectorView2D.java).  Detector layers representing **PCAL**, **ECinner** and **ECouter**
 are accessible via buttons **PC**, **ECi** and **ECo** at the bottom of the detector panel.  Readout layers within each detector are displayed using buttons at the strip level (**U,V,W**) or pixel level (**PIX**).  Finally at the top of the detector panel are buttons for selecting the color map, where readout layer elements are weighted with events (**EVT**), events normalized to readout area (**NEVT**) or raw energy (**ADC U, ADC V, ADC W, ADC U+V+W**). 
 
