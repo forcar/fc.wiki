@@ -16,7 +16,7 @@ ECMon extends abstract class [DetectorMonitor](https://github.com/forcar/fc/blob
 
 The graphical context of ECMon is provided by the [MonitorApp](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/MonitorApp.java) class, which also handles EVIO I/O from either a disk file or the ET ring.  MonitorApp displays a detector panel at top left, a set of control panels at bottom left and a monitor panel at right.  
 
-## Detector Panel
+### Detector Panel
 ![](https://github.com/forcar/fc/blob/master/images/ECMon-1.png)
 
 The detector elements are built from [DetectorShape2D](https://github.com/forcar/fc/blob/1fa6fa79aabff61cea90f42f832869867add1f18/clas-fc/src/org/clas/fcmon/detector/view/DetectorShape2D.java) objects and displayed inside  [DetectorPane2D](https://github.com/forcar/fc/blob/1fa6fa79aabff61cea90f42f832869867add1f18/clas-fc/src/org/clas/fcmon/detector/view/DetectorPane2D.java) panels which are organized as layers in ECMon using  [DetectorView2D](https://github.com/forcar/fc/blob/1fa6fa79aabff61cea90f42f832869867add1f18/clas-fc/src/org/clas/fcmon/detector/view/DetectorView2D.java).  Detector layers representing **PCAL**, **ECinner** and **ECouter**
@@ -24,7 +24,7 @@ are accessible via buttons **PC**, **ECi** and **ECo** at the bottom of the dete
 
 ![](https://github.com/forcar/fc/blob/master/images/ECMon-1-detail-1.png)
 
-## Control Panel
+### Control Panel
 The control panel contains three classes ([EventControl](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/EventControl.java), [DisplayControl](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/DisplayControl.java) and [Mode7Emulation](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/Mode7Emulation.java)) 
  
 ![](https://github.com/forcar/fc/blob/master/images/ECMon-1-detail-2.png)
