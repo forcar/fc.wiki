@@ -25,7 +25,7 @@ are accessible via buttons **PC**, **ECi** and **ECo** at the bottom of the dete
 ![](https://github.com/forcar/fc/blob/master/images/ECMon-1-detail-1.png)
 
 ### Control Panel
-The control panel contains three classes ([EventControl](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/EventControl.java), [DisplayControl](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/DisplayControl.java) and [Mode7Emulation](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/Mode7Emulation.java)) 
+The control panel contains three classes ([EventControl](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/EventControl.java), [DisplayControl](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/DisplayControl.java) and [Mode7Emulation](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/Mode7Emulation.java)).  EventControl displays buttons for streaming EVIO data (**>>**), pausing the stream (**||**) and single-stepping forward (**>**) or backward (**<**) through the data stream.  Duration of delay between event display updates in single event mode is available at right.
  
 ![](https://github.com/forcar/fc/blob/master/images/ECMon-1-detail-2.png)
 
