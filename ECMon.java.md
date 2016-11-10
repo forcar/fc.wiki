@@ -10,7 +10,7 @@
 
 #####Status: Both PCAL and EC Electromagnetic Calorimeters currently implemented. 
 
-#####Description of Classes (COATJAVA 3.0 version):
+##Description of Classes (COATJAVA 3.0 version):
 
 ECMon extends abstract class [DetectorMonitor](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/DetectorMonitor.java) which provides the abstract methods init(),analyze() and close() and implements the COATJAVA 3.0 interfaces [IDataEventListener] (https://github.com/JeffersonLab/clas12rec/blob/ee10006aadd4bb5c59566ff846aa9e855af8c221/clas-io/src/main/java/org/jlab/io/task/IDataEventListener.java) (which provides the EVIO event to ECMon) and [DetectorListener](https://github.com/JeffersonLab/clas12rec/blob/ee10006aadd4bb5c59566ff846aa9e855af8c221/clas-detector/src/main/java/org/jlab/detector/view/DetectorListener.java) (which passes to ECMon the detector shape entered by the mouse for updating the shape color map.)
 
