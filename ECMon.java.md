@@ -33,6 +33,7 @@ The control panel implements three classes ([EventControl](https://github.com/fo
  The monitor panel uses a JTabbedPane with each tab containing a single or multiple instances of  [EmbeddedCanvas](https://github.com/gavalian/groot/blob/5fde9af002bd5a2ead3de653b1f053a165b1ba7f/src/main/java/org/jlab/groot/graphics/EmbeddedCanvas.java) to display a group of user-defined monitored objects (Histos,graphs,tables).  Typically these monitored objects are updated according to the detector element identified by the mouse in the detector view.  Basically the framework provides the callback from the detector object mouseover to the EmbeddedCanvas and it is up to the user to decide how to map that connection to the desired monitored or calibrated object.
 
 Each tabbed pane represents a separate class **_EC*app.java_** used to manage the organization, function and display of the monitoring task. Currently implements are the tabs shown below.  These will be described in detail further down in the Wiki. 
+
 ![](https://github.com/forcar/fc/blob/master/images/ECMon-1-detail-3.png)
 
 At the bottom of the monitor panel are buttons to **Clear**, **Save** or **Load** datasets (mainly Histograms).  A run number entry box (Run:) is provided at right.  Other buttons may appear depending on the monitoring app chosen.
