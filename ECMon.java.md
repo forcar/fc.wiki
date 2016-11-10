@@ -36,7 +36,7 @@ Each tabbed pane represents a separate class **_EC*app.java_** used to manage th
 
 ![](https://github.com/forcar/fc/blob/master/images/ECMon-1-detail-3.png)
 
-At the bottom of the monitor panel are buttons to **Clear**, **Save** or **Load** datasets (mainly Histograms).  A run number entry box (Run:) is provided at right.  Other buttons may appear depending on the monitoring app chosen.
+At the bottom of the monitor panel are buttons to **Clear**, **Save** or **Load** datasets (mainly Histograms).  A run number entry box (**Run:**) is provided at right.  Other buttons may appear depending on the monitoring app chosen.
   
 ![](https://github.com/forcar/fc/blob/master/images/ECMon-1-detail-4.png)
 
