@@ -23,6 +23,10 @@ are accessible via buttons **PC**, **ECi** and **ECo** at the bottom of the dete
 
 ![](https://github.com/forcar/fc/blob/master/images/ECMon-1-detail-1.png)
 
+The control panel contains three classes ([EventControl](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/EventControl.java), [DisplayControl](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/DisplayControl.java) and [Mode7Emulation](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/Mode7Emulation.java)) 
+
+https://github.com/forcar/fc/blob/master/images/ECMon-1-detail-2.png
+
  The monitor panel uses a JTabbedPane with each tab containing an  [EmbeddedCanvas](https://github.com/gavalian/groot/blob/5fde9af002bd5a2ead3de653b1f053a165b1ba7f/src/main/java/org/jlab/groot/graphics/EmbeddedCanvas.java) to display a group of user-defined monitored objects (Histos,graphs,tables).  Typically these monitored objects are updated according to the detector element identified by the mouse in the detector view.  Basically the framework provides the callback from the detector object mouseover to the EmbeddedCanvas and it is up to the user to decide how to map that connection to the desired monitored or calibrated object.
 
 Detector shapes for strips and pixels are derived from CCDB using the [CalDrawDB](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/CalDrawDB.java) class written by Nick Compton.  Vertex coordinates for pixels are found from all possible U,V,W strip overlaps using Polygon2D* methods from the [javaGeom](https://github.com/dlegland/javaGeom) package.  Utility classes [Pixel.java](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/Pixel.java) and [Strip.java](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/Strip.java) are used to store relevant information needed for strip PCAL and EC PMT gain and attenuation calibrations.  Both detector shape initialization and utility class filling is performed by [ECPixels.java](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/ECPixels.java).
