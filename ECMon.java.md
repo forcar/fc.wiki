@@ -48,7 +48,7 @@ At the bottom of the monitor panel are buttons to **Clear**, **Save** or **Load*
   
 ![](https://github.com/forcar/fc/blob/master/images/ECMon-1-detail-4.png)
 
-##ECPixels
+###ECPixels
 The class [ECPixels](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ec/ECPixels.java) is used to store data structures shared by the EC*app classes displayed in the monitor panel tabs.  A number of convenience classes are instantiated and filled in ECPixels. Detector shapes for strips and pixels are derived from CCDB using the [CalDrawDB](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/CalDrawDB.java) class written by Nick Compton.  Vertex coordinates for pixels are found from all possible U,V,W strip overlaps using Polygon2D* methods from the [javaGeom](https://github.com/dlegland/javaGeom) package.  Utility classes [Pixel.java](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/Pixel.java) and [Strip.java](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/Strip.java) are used to store relevant information needed for strip PCAL and EC PMT gain and attenuation calibrations. Histograms used for raw and reconstructed quantities as well as Detector colormaps are stored in the DetectorCollection class.   Calibrated EC or PCAL strips are stored as DetectorCollection objects using the [CalibrationData](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/CalibrationData.java) class. 
 
 #####Canvas Tab Application Classes
