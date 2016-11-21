@@ -63,13 +63,12 @@ The class [ECPixels](https://github.com/forcar/fc/blob/master/clas-fc/src/org/cl
 
 #####Required txt files:
 * `/etc/bankdefs/clas12/*.xml` (standard component of COATJAVA distribution)
-* `/etc/bankdefs/translation/*.table` (for decoding data from Forward Carriage)
 
 #####JAR files
 These JAR files should supersede any pre-existing copies in the lib/clas/* or lib/plugins/* path of COATJAVA directory: 
 * [clas-fc.jar] (https://github.com/forcar/fc/tree/master/clas-fc)
-* [coat-libs-2.0-SNAPSHOT.jar] (https://github.com/forcar/fc/tree/master/clas-fc)
-* [clasrec-ec-2.0-SNAPSHOT.jar](https://github.com/forcar/fc/tree/master/clas-fc)
+* [coat-libs-3.0-SNAPSHOT.jar] (https://github.com/forcar/fc/tree/master/clas-fc)
+* [clasdetector-ec-1.0-SNAPSHOT.jar](https://github.com/forcar/fc/tree/master/clas-fc)
 
 #####Sample input EVIO files:
 * `/work/clas/clas12/lcsmith/clas12/forcar/gemc/fc-muon-500k-s2.evio`  
