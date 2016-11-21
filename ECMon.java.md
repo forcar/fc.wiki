@@ -66,7 +66,7 @@ The class [ECPixels](https://github.com/forcar/fc/blob/master/clas-fc/src/org/cl
 
 #####JAR files
 These JAR files should supersede any pre-existing copies in the lib/clas/* or lib/plugins/* path of COATJAVA directory: 
-* [clas-fc.jar] (https://github.com/forcar/fc/tree/master/clas-fc)
+* [clas-fc.jar] (https://github.com/forcar/fc/blob/master/clas-fc/clas-fc.jar)
 * [coat-libs-3.0-SNAPSHOT.jar] (https://github.com/forcar/fc/blob/master/clas-fc/coat-libs-3.0-SNAPSHOT.jar)
 * [clasdetector-ec-1.0-SNAPSHOT.jar](https://github.com/forcar/fc/blob/master/clas-fc/clas12detector-ec-1.0-SNAPSHOT.jar)
 
