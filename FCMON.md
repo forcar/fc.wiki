@@ -4,6 +4,8 @@
 
 #####Purpose: Display scalers for DSC2 and FADC250 modules on forward carriage.
 
+#####Author: Sergey Boyarinov and Cole Smith 
+
 #####Usage: `fcmon` 
 
 #####Restrictions: 
