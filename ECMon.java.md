@@ -4,11 +4,11 @@
 ***
 ##Contributors: Cole Smith (UVA), Nick Compton (Ohio U), Taya Chetry (Ohio U).
 
-####Purpose: Display and monitor raw and calibrated data from the Electromagnetic Calorimeters.
+##Purpose: Display and monitor raw and calibrated data from the Electromagnetic Calorimeters.
 
-####Usage: [ECMon.sh](https://github.com/forcar/fc/tree/master/clas-fc)
+###Usage: [ECMon.sh](https://github.com/forcar/fc/tree/master/clas-fc)
 
-####Status: Both PCAL and EC Electromagnetic Calorimeters currently implemented. 
+###Status: Both PCAL and EC Electromagnetic Calorimeters currently implemented. 
 
 ##Description of Classes (COATJAVA 3.0 version)
 
