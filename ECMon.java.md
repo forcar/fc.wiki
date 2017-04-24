@@ -37,7 +37,7 @@ The control panel implements three customized classes ([EventControl](https://gi
  
 ![](https://github.com/forcar/fc/blob/master/images/ECMon-1-detail-2.png)
 
-###Monitor Panel
+### Monitor Panel
  The monitor panel uses a JTabbedPane with each tab containing a single or multiple instances of  [EmbeddedCanvas](https://github.com/gavalian/groot/blob/5fde9af002bd5a2ead3de653b1f053a165b1ba7f/src/main/java/org/jlab/groot/graphics/EmbeddedCanvas.java) to display a group of user-defined monitored objects (Histos,graphs,tables).  Typically these monitored objects are updated according to the detector element identified by the mouse in the detector view.  Basically the framework provides the callback from the detector object mouseover to the EmbeddedCanvas and it is up to the user to decide how to map that connection to the desired monitored or calibrated object.
 
 Each tabbed pane represents a separate class **_EC*app.java_** used to manage the organization, function and display of the monitoring task. Currently implemented are the tabs shown below.  These will be described in detail further down in the Wiki. 
@@ -48,10 +48,10 @@ At the bottom of the monitor panel are buttons to **Clear**, **Save** or **Load*
   
 ![](https://github.com/forcar/fc/blob/master/images/ECMon-1-detail-4.png)
 
-###ECPixels
+### ECPixels
 The class [ECPixels](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ec/ECPixels.java) is used to store data structures shared by the **_EC*app_** classes displayed in the monitor panel tabs.  A number of convenience classes are instantiated and filled in ECPixels. Detector shapes for strips and pixels are derived from CCDB using the [CalDrawDB](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/CalDrawDB.java) class written by Nick Compton.  Vertex coordinates for pixels are found from all possible U,V,W strip overlaps using Polygon2D* methods from the [javaGeom](https://github.com/dlegland/javaGeom) package.  Utility classes [Pixel.java](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/Pixel.java) and [Strip.java](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/Strip.java) are used to store relevant information needed for strip PCAL and EC PMT gain and attenuation calibrations. Histograms used for raw and reconstructed quantities as well as Detector colormaps are stored in the DetectorCollection class.   Calibrated EC or PCAL strips are stored as DetectorCollection objects using the [CalibrationData](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/tools/CalibrationData.java) class. 
 
-#####Canvas Tab Application Classes
+##### Canvas Tab Application Classes
 * [ECMode1App](https://github.com/forcar/fc/wiki/ECMon.ECMode1App)
 * [Mode1](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECMode1App.java)
 * [SingleEvent](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECSingleEventApp.java)
@@ -61,20 +61,20 @@ The class [ECPixels](https://github.com/forcar/fc/blob/master/clas-fc/src/org/cl
 * [Timing](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECTimingApp.java)
 * [RawHistos](https://github.com/forcar/fc/blob/master/clas-fc/src/org/clas/fcmon/ui/ECRawHistoApp.java)
 
-#####Required txt files:
+##### Required txt files:
 * `/etc/bankdefs/clas12/*.xml` (standard component of COATJAVA distribution)
 
-#####JAR files
+##### JAR files
 These JAR files should supersede any pre-existing copies in the lib/clas/* or lib/plugins/* path of COATJAVA directory: 
 * [clas-fc.jar] (https://github.com/forcar/fc/blob/master/clas-fc/clas-fc.jar)
 * [coat-libs-3.0-SNAPSHOT.jar] (https://github.com/forcar/fc/blob/master/clas-fc/coat-libs-3.0-SNAPSHOT.jar)
 * [clasdetector-ec-1.0-SNAPSHOT.jar](https://github.com/forcar/fc/blob/master/clas-fc/clas12detector-ec-1.0-SNAPSHOT.jar)
 
-#####Sample input EVIO files:
+##### Sample input EVIO files:
 * `/work/clas/clas12/lcsmith/clas12/forcar/gemc/fc-muon-500k-s2.evio`  
 * `/work/clas/clas12/lcsmith/clas12/forcar/data/sector2_000251_mode7.evio.0`  
 
-####GUI Mainframe
+#### GUI Mainframe
 ##### STRIP VIEW
 ![](https://github.com/forcar/fc/blob/master/images/ECMon-1.png)
 ##### PIXEL VIEW
